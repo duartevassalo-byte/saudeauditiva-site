@@ -1,5 +1,27 @@
 [
   {
+    "slug": "audicao-equilibrio-quedas",
+    "titulo": "Audição e quedas: uma ligação a conhecer",
+    "categoria": "prevencao",
+    "resumo": "O ouvido não serve só para ouvir: também ajuda a manter o equilíbrio. Saiba o que os estudos indicam sobre audição e quedas e como reduzir o risco.",
+    "data": "2026-12-12",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/audicao-equilibrio-quedas.jpg",
+    "social": {
+      "facebook": "Já deu por si a assustar-se com alguém que se aproximou sem ter ouvido os passos? Ou a sentir-se menos seguro a andar na rua?\n\nO ouvido interno participa tanto na audição como no equilíbrio, e vários estudos encontraram uma associação entre perda auditiva e quedas em adultos mais velhos.\n\nNo artigo explicamos porque é que estas duas funções estão ligadas, o que se sabe sobre o tema e que medidas simples ajudam a prevenir quedas.",
+      "instagram": "O ouvido não serve só para ouvir: também ajuda a manter o equilíbrio. Saiba o que os estudos indicam sobre audição e quedas e como reduzir o risco.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audicao",
+        "#equilibrio",
+        "#prevencaodequedas",
+        "#envelhecimentoativo",
+        "#perdaauditiva"
+      ]
+    }
+  },
+  {
     "slug": "anel-inducao-bobina-t",
     "titulo": "Anel de indução: ouvir melhor em espaços públicos",
     "categoria": "aparelhos",
