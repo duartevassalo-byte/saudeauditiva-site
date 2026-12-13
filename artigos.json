@@ -1,5 +1,27 @@
 [
   {
+    "slug": "ouvir-mas-nao-perceber",
+    "titulo": "Ouve, mas não percebe? Quando as palavras perdem nitidez",
+    "categoria": "sinais-alerta",
+    "resumo": "Ouvir a voz não é o mesmo que perceber as palavras. Saiba porque a fala perde nitidez com a idade e porque este sinal merece uma avaliação.",
+    "data": "2026-12-13",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/ouvir-mas-nao-perceber.jpg",
+    "social": {
+      "facebook": "Já lhe aconteceu ouvir perfeitamente que alguém está a falar, mas não conseguir perceber as palavras? Ou achar que os outros «comem as palavras»?\n\nAs vogais dão volume à voz, mas muitas consoantes, mais agudas e mais fracas, é que lhe dão nitidez. Quando a audição dos sons agudos diminui, a voz continua a ouvir-se, mas as palavras confundem-se.\n\nNo artigo explicamos porque isto acontece, a que sinais deve estar atento e como se avalia a compreensão da fala.",
+      "instagram": "«Eu ouço, só não percebo.» Ouvir a voz não é o mesmo que perceber as palavras, e esta queixa é muitas vezes um dos primeiros sinais de perda auditiva.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#perdaauditiva",
+        "#audicao",
+        "#presbiacusia",
+        "#sinaisdealerta",
+        "#comunicacao"
+      ]
+    }
+  },
+  {
     "slug": "audicao-equilibrio-quedas",
     "titulo": "Audição e quedas: uma ligação a conhecer",
     "categoria": "prevencao",
