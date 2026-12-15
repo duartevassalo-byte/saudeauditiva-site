@@ -1,5 +1,27 @@
 [
   {
+    "slug": "legendas-alertas-tecnologias-apoio",
+    "titulo": "Legendas, alertas e outras ajudas para quem ouve mal",
+    "categoria": "aparelhos",
+    "resumo": "Legendas, transcrição no telemóvel, campainhas luminosas e telefones amplificados podem facilitar o dia-a-dia de quem ouve mal. Saiba o que existe e os seus limites.",
+    "data": "2026-12-15",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/legendas-alertas-tecnologias-apoio.jpg",
+    "social": {
+      "facebook": "Liga as legendas na televisão para perceber melhor o que dizem? Ou já aconteceu não ouvir a campainha nem o telefone?\n\nPara além dos aparelhos auditivos, há ajudas simples para quem ouve mal: legendas, transcrição no telemóvel, campainhas com luz e telefones amplificados. Não tratam a perda auditiva, mas facilitam o dia-a-dia.\n\nNo artigo explicamos o que existe, onde encontrar estas funções e quais são os seus limites.",
+      "instagram": "Legendas, transcrição no telemóvel, campainhas luminosas: pequenas ajudas que tornam o dia-a-dia mais fácil para quem ouve mal — e que não substituem uma avaliação auditiva.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#perdaauditiva",
+        "#acessibilidade",
+        "#tecnologiasdeapoio",
+        "#envelhecimentoativo",
+        "#audicao"
+      ]
+    }
+  },
+  {
     "slug": "ouvir-mal-consultas-medicas",
     "titulo": "Ouvir mal nas consultas médicas: como não perder informação",
     "categoria": "perda-auditiva",
