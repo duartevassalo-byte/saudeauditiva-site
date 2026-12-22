@@ -1,5 +1,27 @@
 [
   {
+    "slug": "localizar-sons-audicao",
+    "titulo": "Não sabe de onde vem o som? Um sinal a valorizar",
+    "categoria": "sinais-alerta",
+    "resumo": "Não encontrar o telemóvel quando toca ou virar-se para o lado errado pode indicar que os ouvidos já não ouvem por igual.",
+    "data": "2026-12-22",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/localizar-sons-audicao.jpg",
+    "social": {
+      "facebook": "O telemóvel toca em casa e não consegue perceber de onde vem o som? Alguém o chama e olha para o lado errado?\n\nPara saber a direcção de um som, o cérebro compara o que chega a cada ouvido. Quando um ouve pior do que o outro, essa pista falha, e muitas vezes é um dos primeiros sinais de que a audição mudou.\n\nNo artigo explicamos como funciona a localização dos sons, que sinais merecem atenção, porque é também uma questão de segurança e quando a situação é urgente.",
+      "instagram": "Não encontra o telemóvel quando toca ou vira-se para o lado errado quando o chamam? Pode ser sinal de que os dois ouvidos já não ouvem por igual.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audicao",
+        "#perdaauditiva",
+        "#sinaisdealerta",
+        "#envelhecersaudavel",
+        "#prevencao"
+      ]
+    }
+  },
+  {
     "slug": "aparelhos-auditivos-na-gaveta",
     "titulo": "Aparelhos auditivos na gaveta: como voltar a usá-los",
     "categoria": "aparelhos",
