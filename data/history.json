@@ -526,5 +526,11 @@
     "slug": "localizar-sons-audicao",
     "titulo": "Não sabe de onde vem o som? Um sinal a valorizar",
     "published_at": "2026-12-22"
+  },
+  {
+    "topic_id": "pa-019",
+    "slug": "ver-mal-ouvir-mal",
+    "titulo": "Ver mal e ouvir mal: quando os dois sentidos falham",
+    "published_at": "2026-12-23"
   }
 ]

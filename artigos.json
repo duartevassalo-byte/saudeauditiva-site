@@ -1,5 +1,27 @@
 [
   {
+    "slug": "ver-mal-ouvir-mal",
+    "titulo": "Ver mal e ouvir mal: quando os dois sentidos falham",
+    "categoria": "perda-auditiva",
+    "resumo": "Com a idade, visão e audição mudam muitas vezes ao mesmo tempo. Quando ambas falham, cada sentido deixa de compensar o outro.",
+    "data": "2026-12-23",
+    "tempo_leitura": "5 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/ver-mal-ouvir-mal.jpg",
+    "social": {
+      "facebook": "Já reparou que percebe melhor uma conversa quando vê a cara de quem fala? E que, com a luz fraca, parece ouvir pior?\n\nOs olhos ajudam a ouvir e os ouvidos ajudam a orientar. Com a idade, visão e audição mudam muitas vezes ao mesmo tempo, e quando os dois falham, um deixa de poder compensar o outro.\n\nNo artigo explicamos o que muda no dia-a-dia, porque vale a pena avaliar os dois sentidos e que pequenas adaptações facilitam a comunicação em casa.",
+      "instagram": "Os olhos ajudam a ouvir e os ouvidos ajudam a orientar. Quando visão e audição falham ao mesmo tempo, vale a pena cuidar das duas em conjunto.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audicao",
+        "#visao",
+        "#perdaauditiva",
+        "#envelhecersaudavel",
+        "#familia"
+      ]
+    }
+  },
+  {
     "slug": "localizar-sons-audicao",
     "titulo": "Não sabe de onde vem o som? Um sinal a valorizar",
     "categoria": "sinais-alerta",
