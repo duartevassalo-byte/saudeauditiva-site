@@ -1,5 +1,27 @@
 [
   {
+    "slug": "musica-soa-diferente",
+    "titulo": "Música que soa diferente? Pode ser a audição",
+    "categoria": "sinais-alerta",
+    "resumo": "Quando a música perde o brilho, soa distorcida ou desafinada, a causa pode estar no ouvido. Saiba porque acontece e quando procurar ajuda.",
+    "data": "2026-12-26",
+    "tempo_leitura": "5 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/musica-soa-diferente.jpg",
+    "social": {
+      "facebook": "A sua música preferida parece ter perdido o brilho? O piano soa estranho, os instrumentos confundem-se ou as passagens mais fortes incomodam?\n\nA música é um dos sons mais exigentes para o ouvido. Por isso, alterações da audição podem notar-se primeiro ao ouvir as canções de sempre, antes mesmo de afectarem as conversas.\n\nNo artigo explicamos porque a música pode soar diferente, que sintomas merecem atenção, quando a mudança é motivo de urgência e o que se pode fazer.",
+      "instagram": "Se a música que sempre ouviu começou a soar abafada, distorcida ou desafinada, a causa pode estar na audição. Vale a pena fazer uma avaliação.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audicao",
+        "#musica",
+        "#perdaauditiva",
+        "#sinaisdealerta",
+        "#envelhecersaudavel"
+      ]
+    }
+  },
+  {
     "slug": "ouvidos-aviao-pressao",
     "titulo": "Ouvidos e avião: como evitar a dor na descida",
     "categoria": "prevencao",
