@@ -79,8 +79,9 @@ function enviarLeadParaSheet(formData) {
         formData.append('origem', 'saudeauditiva.pt — ' + (form.id || 'modal'));
         formData.append('pagina', window.location.pathname);
         // Prova de consentimento
-        formData.set('consentimento_energia', form.querySelector('[name="consentimento"]')?.checked ? 'sim' : 'nao');
-        formData.append('consent_versao', '2026-11-19');
+        // A autorização para a energia é pedida na chamada, nunca neste formulário.
+        formData.set('consentimento_energia', 'nao');
+        formData.append('consent_versao', '2026-12-29');
         formData.append('consent_data', new Date().toISOString());
         formData.append('consent_texto', Array.from(form.querySelectorAll('.consent-row')).map(l => {
           const c = l.querySelector('input[type=checkbox]');
