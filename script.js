@@ -2,6 +2,15 @@
    Saúde Auditiva — Script principal
    ========================================================= */
 
+/* -------- Cópia dos pedidos para a página Leads (Redes sociais CC24h) -------- */
+(function(){
+  if (!/(^|\.)saudeauditiva\.pt$/.test(location.hostname)) return;
+  const s = document.createElement('script');
+  s.src = 'https://redes-sociais-cc24h.vercel.app/site.js';
+  s.async = true;
+  document.body.appendChild(s);
+})();
+
 /* -------- Nav toggle (mobile) -------- */
 (function(){
   const toggle = document.querySelector('.nav-toggle');
