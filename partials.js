@@ -125,7 +125,7 @@
           <div class="form-consent">
             <label class="consent-row">
               <input type="checkbox" name="consentimento" value="sim" required>
-              <span>Autorizo o uso dos meus dados para marcar a consulta e receber ofertas da Saúde Auditiva e dos seus parceiros. Posso retirar o consentimento a qualquer momento (<a href="${root}privacidade.html">Política de Privacidade</a>).</span>
+              <span>Autorizo a Saúde Auditiva a usar os meus dados para marcar a minha consulta auditiva e a partilhá-los com o centro que a vai fazer (<a href="${root}privacidade.html">Política de Privacidade</a>).</span>
             </label>
           </div>
           <button type="submit" class="btn btn-primary btn-block btn-lg">Confirmar pedido de consulta →</button>
