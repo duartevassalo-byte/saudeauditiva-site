@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tem dificuldade em seguir as conversas à mesa? Avaliação gratuita — Saúde Auditiva</title>
+<meta name="description" content="Custa-lhe seguir conversas em família ou em restaurantes? Faça uma avaliação auditiva gratuita perto de si.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://saudeauditiva.pt/conversas-em-familia.html">
+<meta property="og:title" content="Tem dificuldade em seguir as conversas à mesa?">
+<meta property="og:description" content="Custa-lhe seguir conversas em família ou em restaurantes? Faça uma avaliação auditiva gratuita perto de si.">
+<meta property="og:image" content="https://saudeauditiva.pt/img/landing/conversas-em-familia-1.jpg">
+<meta property="og:url" content="https://saudeauditiva.pt/conversas-em-familia.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f9f7f3;--paper-dim:#f1ede5;--ink:#1c1917;--mute:#57534e;--rule:#e0d9cc;--accent:#1a5c3a;--accent-dark:#124028;--accent-soft:#e7efea;--warn:#b45309;--serif:'Libre Baskerville',Georgia,serif;--sans:'Libre Franklin',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.top{background:var(--accent-dark);color:#fff;font-size:15px;text-align:center;padding:9px 12px}
+.top a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+header.brand{padding:16px 0;border-bottom:1px solid var(--rule)}
+header.brand .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:var(--serif);font-size:22px;color:var(--ink);text-decoration:none}
+.logo em{color:var(--accent)}
+.phone{font-weight:700;color:var(--accent);text-decoration:none;font-size:17px;white-space:nowrap}
+
+.hero{padding:34px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"intro quiz" "extra quiz";column-gap:36px;align-items:start}
+.h-intro{grid-area:intro}.h-extra{grid-area:extra}.quiz{grid-area:quiz}
+.kicker{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:20px;margin-bottom:14px}
+h1{font-family:var(--serif);font-size:38px;line-height:1.18;margin-bottom:14px}
+.lead{font-size:19px;color:var(--mute);margin-bottom:20px}
+.ticks{list-style:none;display:grid;gap:9px;margin-bottom:22px}
+.ticks li{padding-left:34px;position:relative;font-weight:500}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.hero-img{width:100%;border-radius:14px;display:block;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}
+
+/* Formulário em passos */
+.quiz{background:#fff;border:1px solid var(--rule);border-radius:16px;box-shadow:0 10px 30px rgba(28,25,23,.08);padding:24px;position:sticky;top:16px}
+.quiz h2{font-family:var(--serif);font-size:23px;line-height:1.25;margin-bottom:4px}
+.quiz .sub{color:var(--mute);font-size:15px;margin-bottom:16px}
+.bar{height:8px;background:var(--paper-dim);border-radius:8px;overflow:hidden;margin-bottom:6px}
+.bar span{display:block;height:100%;width:25%;background:var(--accent);transition:width .3s}
+.stepn{font-size:13px;color:var(--mute);margin-bottom:16px;font-weight:600}
+.step{display:none}.step.on{display:block;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.q{font-size:20px;font-weight:700;margin-bottom:14px;line-height:1.3}
+.opts{display:grid;gap:10px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:18px;font-weight:600;padding:16px 18px;border:2px solid var(--rule);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover,.opt:focus-visible{border-color:var(--accent);background:var(--accent-soft);outline:none}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+label.f{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
+input.t{width:100%;font:inherit;font-size:19px;padding:14px 14px;border:2px solid var(--rule);border-radius:10px;background:#fff}
+input.t:focus{border-color:var(--accent);outline:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);margin:14px 0 4px;line-height:1.45}
+.consent input{width:22px;height:22px;flex:0 0 22px;margin-top:1px;accent-color:var(--accent)}
+.btn{display:block;width:100%;font:inherit;font-size:19px;font-weight:700;padding:17px;border:0;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer;margin-top:16px;text-align:center;text-decoration:none}
+.btn:hover{background:var(--accent-dark)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.back{background:none;border:0;font:inherit;font-size:15px;color:var(--mute);cursor:pointer;margin-top:12px;text-decoration:underline}
+.err{color:#b91c1c;font-size:14px;margin-top:8px;display:none}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:10px}
+.ok{text-align:center;padding:10px 0}
+.ok .big{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.ok h3{font-family:var(--serif);font-size:24px;margin-bottom:8px}
+
+section.band{padding:44px 0;border-top:1px solid var(--rule)}
+section.band h2{font-family:var(--serif);font-size:28px;line-height:1.25;margin-bottom:10px}
+.intro{color:var(--mute);max-width:700px;margin-bottom:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:20px}
+.card .n{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mute);font-size:16px}
+.signs{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.signs ul{list-style:none;display:grid;gap:10px}
+.signs li{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:12px 14px 12px 44px;position:relative;font-weight:500}
+.signs li::before{content:"?";position:absolute;left:12px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:var(--warn);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.signs img{width:100%;border-radius:14px;display:block}
+.stat{background:var(--accent-dark);color:#fff;border-radius:16px;padding:30px;text-align:center}
+.stat .num{font-family:var(--serif);font-size:44px;line-height:1.1;margin-bottom:8px}
+.stat p{opacity:.9;max-width:620px;margin:0 auto}
+.stat small{display:block;opacity:.7;font-size:13px;margin-top:10px}
+.faq details{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+.faq p{color:var(--mute);margin-top:8px;font-size:16px}
+.cta-end{text-align:center}
+.cta-end .btn{max-width:420px;margin:18px auto 0}
+footer{border-top:1px solid var(--rule);padding:24px 0 100px;font-size:13px;color:var(--mute)}
+footer .links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--rule);padding:10px 14px;display:none;gap:10px;z-index:20;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+.sticky a{flex:1;margin:0;padding:14px;font-size:17px}
+.sticky a.alt{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;grid-template-areas:"intro" "quiz" "extra";row-gap:20px}
+  .hero{padding-top:22px}
+  .lead{font-size:17px;margin-bottom:0}
+  .h-extra{margin-top:6px}
+  .quiz{position:static}
+  .hero-img{display:none}
+  h1{font-size:30px}
+  .grid3,.signs{grid-template-columns:1fr}
+  .sticky{display:flex}
+}
+@media (max-width:420px){.top{font-size:14px}.logo{font-size:19px}.phone{font-size:15px}}
+</style>
+</head>
+<body>
+
+<div class="top">Avaliação auditiva gratuita · Prefere ligar? <a href="tel:+351210303361">210 303 361</a></div>
+
+<header class="brand"><div class="wrap">
+  <a class="logo" href="index.html">Saúde <em>Auditiva</em></a>
+  <a class="phone" href="tel:+351210303361">📞 210 303 361</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="h-intro">
+    <span class="kicker">Para quem tem 60 ou mais anos</span>
+    <h1>Tem dificuldade em seguir as conversas à mesa?</h1>
+    <p class="lead">Quando há barulho à volta, as conversas tornam-se difíceis de acompanhar. Pode ser um sinal de perda auditiva. A avaliação é rápida e gratuita.</p>
+  </div>
+  <div class="h-extra">
+    <ul class="ticks">
+      <li>Avaliação gratuita e sem compromisso de compra</li>
+      <li>Feita por um especialista, em cerca de 30 minutos</li>
+      <li>Num consultório perto de si</li>
+      <li>Pode trazer o marido, a mulher ou um familiar</li>
+    </ul>
+    <img class="hero-img" src="img/landing/conversas-em-familia-1.jpg" alt="Pessoa sénior" width="720" height="540">
+  </div>
+
+  <div class="quiz" id="quiz">
+    <h2>Veja se pode fazer a avaliação gratuita</h2>
+    <p class="sub">Responda a 3 perguntas. Demora menos de 1 minuto.</p>
+    <div class="bar"><span id="bar"></span></div>
+    <div class="stepn" id="stepn">Pergunta 1 de 3</div>
+
+    <form id="lp-form" novalidate>
+      <input type="hidden" name="idade" id="f-idade">
+      <input type="hidden" name="dificuldade" id="f-dif">
+
+      <div class="step on" data-step="1">
+        <p class="q">Que idade tem?</p>
+        <div class="opts" data-field="f-idade">
+          <button type="button" class="opt" data-v="Menos de 60">Menos de 60 anos</button>
+          <button type="button" class="opt" data-v="60 a 69">60 a 69 anos</button>
+          <button type="button" class="opt" data-v="70 ou mais">70 anos ou mais</button>
+        </div>
+      </div>
+
+      <div class="step" data-step="2">
+        <p class="q">Sente dificuldade em ouvir no dia a dia?</p>
+        <div class="opts" data-field="f-dif">
+          <button type="button" class="opt" data-v="Sim, muitas vezes">Sim, muitas vezes</button>
+          <button type="button" class="opt" data-v="Às vezes">Às vezes</button>
+          <button type="button" class="opt" data-v="Não, quero só confirmar">Não, quero só confirmar</button>
+        </div>
+        <button type="button" class="back" data-back>← Voltar</button>
+      </div>
+
+      <div class="step" data-step="3">
+        <p class="q">Qual é o seu código postal?</p>
+        <p class="sub" style="margin-bottom:6px">Serve para encontrarmos o consultório mais perto de si.</p>
+        <input class="t" id="f-cp" name="codigo_postal" inputmode="numeric" autocomplete="postal-code" placeholder="Ex.: 1000-001" maxlength="8">
+        <p class="err" id="err-cp">Escreva pelo menos os 4 primeiros números do código postal.</p>
+        <button type="button" class="btn" id="go4">Seguinte →</button>
+        <button type="button" class="back" data-back>← Voltar</button>
+      </div>
+
+      <div class="step" data-step="4">
+        <p class="q">Ótimo, pode fazer a avaliação gratuita. Para quem é a marcação?</p>
+        <label class="f" for="f-nome">Nome</label>
+        <input class="t" id="f-nome" name="nome" autocomplete="name" required>
+        <label class="f" for="f-tel">Telemóvel ou telefone</label>
+        <input class="t" id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="9xx xxx xxx" required>
+        <label class="consent consent-row">
+          <input type="checkbox" id="f-consent" name="consentimento" value="sim" required>
+          <span>Autorizo a Saúde Auditiva a usar os meus dados para marcar a minha avaliação auditiva e a partilhá-los com o consultório que a vai fazer (<a href="privacidade.html" target="_blank">Política de Privacidade</a>).</span>
+        </label>
+        <p class="err" id="err-4">Preencha o nome, um telefone válido e aceite a autorização.</p>
+        <button type="submit" class="btn" id="send">Pedir avaliação gratuita →</button>
+        <p class="note">🔒 Ligamos-lhe para combinar o dia e a hora. Não vendemos nada por telefone.</p>
+        <button type="button" class="back" data-back>← Voltar</button>
+      </div>
+    </form>
+
+    <div class="step ok" id="ok">
+      <div class="big">✓</div>
+      <h3>Pedido recebido!</h3>
+      <p>Obrigado. Vamos ligar-lhe nas próximas horas úteis para combinar o dia e a hora da sua avaliação.</p>
+      <p style="margin-top:10px">Se preferir, ligue já para o <a href="tel:+351210303361"><b>210 303 361</b></a> (seg. a sex., 9h–18h).</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Como funciona</h2>
+  <p class="intro">É simples e não tem custo.</p>
+  <div class="grid3">
+    <div class="card"><div class="n">1</div><h3>Responde às perguntas</h3><p>Leva menos de um minuto, aqui nesta página.</p></div>
+    <div class="card"><div class="n">2</div><h3>Nós ligamos-lhe</h3><p>Combinamos consigo o dia, a hora e o consultório mais perto.</p></div>
+    <div class="card"><div class="n">3</div><h3>Faz a avaliação</h3><p>Um especialista avalia a sua audição em cerca de 30 minutos e explica-lhe o resultado.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap signs">
+  <div>
+    <h2>Reconhece algum destes sinais?</h2>
+    <p class="intro" style="margin-bottom:16px">A audição vai-se perdendo devagar e, muitas vezes, a própria pessoa é a última a notar.</p>
+    <ul>
+      <li>Pede às pessoas para repetirem o que disseram</li>
+      <li>Põe a televisão ou o rádio mais alto do que os outros</li>
+      <li>Tem dificuldade em seguir conversas em restaurantes ou em família</li>
+      <li>Ouve mal ao telefone</li>
+      <li>Sente zumbidos nos ouvidos</li>
+    </ul>
+    <a href="#quiz" class="btn" style="max-width:360px">Fazer a avaliação gratuita →</a>
+  </div>
+  <img src="img/landing/conversas-em-familia-2.jpg" alt="Pessoas seniores" width="720" height="720" loading="lazy">
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="stat">
+    <div class="num">Mais de 1 em cada 4</div>
+    <p>pessoas com mais de 60 anos tem uma perda auditiva que afeta o dia a dia. Detetar cedo faz diferença.</p>
+    <small>Fonte: Organização Mundial da Saúde, Relatório Mundial sobre a Audição (2021).</small>
+  </div>
+</div></section>
+
+<section class="band faq"><div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>A avaliação é mesmo gratuita?</summary><p>Sim. Não paga nada e não fica obrigado a comprar nada.</p></details>
+  <details><summary>Quanto tempo demora?</summary><p>Cerca de 30 minutos, num consultório perto de si.</p></details>
+  <details><summary>Posso levar o meu marido ou a minha mulher?</summary><p>Pode, e cada um pode fazer a sua avaliação. Diga-nos quando lhe ligarmos.</p></details>
+  <details><summary>O que acontece depois de enviar o pedido?</summary><p>Ligamos-lhe para combinar o dia e a hora. Os seus dados só são usados para marcar a avaliação.</p></details>
+</div></section>
+
+<section class="band cta-end"><div class="wrap">
+  <h2>Faça hoje a sua avaliação auditiva gratuita</h2>
+  <p class="intro" style="margin:0 auto">Sem custo e sem compromisso.</p>
+  <a href="#quiz" class="btn">Ver se posso fazer a avaliação →</a>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="links">
+    <a href="index.html">saudeauditiva.pt</a>
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Uso</a>
+    <a href="legal.html">Informação legal</a>
+  </div>
+  <p>Saúde Auditiva · Portal informativo sobre audição em Portugal. A informação desta página não substitui aconselhamento médico. Imagens meramente ilustrativas.</p>
+</div></footer>
+
+<div class="sticky">
+  <a class="btn alt" href="tel:+351210303361">📞 Ligar</a>
+  <a class="btn" href="#quiz">Avaliação grátis</a>
+</div>
+
+<script>
+(function(){
+  var LEADS = 'https://script.google.com/macros/s/AKfycbzIkkYVOvffUVxlN9Yu-tFR9R9QCv9BXaztjU3cUfLETfP6nhI5C3LjRK9Z21_aWslA/exec';
+  var FORMSPREE = 'https://formspree.io/f/mzdyknzg';
+  var form = document.getElementById('lp-form');
+  var steps = form.querySelectorAll('.step');
+  var bar = document.getElementById('bar'), stepn = document.getElementById('stepn');
+  var cur = 1;
+  var utm = new URLSearchParams(location.search);
+
+  function show(n){
+    cur = n;
+    steps.forEach(function(s){ s.classList.toggle('on', +s.dataset.step === n); });
+    bar.style.width = (n * 25) + '%';
+    stepn.textContent = n <= 3 ? 'Pergunta ' + n + ' de 3' : 'Último passo';
+    var first = form.querySelector('.step.on input.t');
+    if (first && window.innerWidth > 860) first.focus();
+  }
+
+  form.querySelectorAll('.opts').forEach(function(box){
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.opt'); if (!b) return;
+      box.querySelectorAll('.opt').forEach(function(x){ x.classList.remove('sel'); });
+      b.classList.add('sel');
+      document.getElementById(box.dataset.field).value = b.dataset.v;
+      setTimeout(function(){ show(cur + 1); }, 180);
+    });
+  });
+  form.querySelectorAll('[data-back]').forEach(function(b){
+    b.addEventListener('click', function(){ show(Math.max(1, cur - 1)); });
+  });
+
+  var cp = document.getElementById('f-cp');
+  cp.addEventListener('input', function(){
+    var d = cp.value.replace(/\D/g, '').slice(0, 7);
+    cp.value = d.length > 4 ? d.slice(0, 4) + '-' + d.slice(4) : d;
+  });
+  document.getElementById('go4').addEventListener('click', function(){
+    var ok = cp.value.replace(/\D/g, '').length >= 4;
+    document.getElementById('err-cp').style.display = ok ? 'none' : 'block';
+    if (ok) show(4);
+  });
+  cp.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ e.preventDefault(); document.getElementById('go4').click(); } });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var tel = document.getElementById('f-tel').value.replace(/[^\d+]/g, '');
+    var consent = document.getElementById('f-consent').checked;
+    var valid = nome.length >= 2 && tel.replace(/\D/g, '').length >= 9 && consent;
+    document.getElementById('err-4').style.display = valid ? 'none' : 'block';
+    if (!valid) return;
+
+    var btn = document.getElementById('send');
+    btn.disabled = true; btn.textContent = 'A enviar…';
+
+    var idade = document.getElementById('f-idade').value;
+    var dif = document.getElementById('f-dif').value;
+    var campanha = [utm.get('utm_source'), utm.get('utm_campaign'), utm.get('utm_content')].filter(Boolean).join(' / ');
+    var fd = new FormData();
+    fd.append('nome', nome);
+    fd.append('telefone', tel);
+    fd.append('mensagem', 'Idade: ' + idade + ' · Dificuldade em ouvir: ' + dif + ' · Código postal: ' + cp.value + (campanha ? ' · Campanha: ' + campanha : ''));
+    fd.append('idade', idade);
+    fd.append('dificuldade', dif);
+    fd.append('codigo_postal', cp.value);
+    fd.append('consentimento', 'sim');
+    fd.append('consent_versao', '2026-12-29');
+    fd.append('consent_data', new Date().toISOString());
+    fd.append('consent_texto', '[x] ' + document.querySelector('.consent-row span').innerText.trim());
+    fd.append('origem', 'saudeauditiva.pt — conversas-em-familia');
+    fd.append('pagina', location.pathname + location.search);
+    fd.append('_subject', 'Nova lead (página conversas-em-familia) — saudeauditiva.pt');
+
+    try {
+      var p = new URLSearchParams();
+      fd.forEach(function(v, k){ p.append(k, v); });
+      fetch(LEADS, { method: 'POST', mode: 'no-cors', body: p, keepalive: true }).catch(function(){});
+    } catch (x) {}
+
+    fetch(FORMSPREE, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
+      .catch(function(){})
+      .then(function(){
+        form.style.display = 'none';
+        document.querySelector('.bar').style.display = 'none';
+        stepn.style.display = 'none';
+        document.getElementById('ok').classList.add('on');
+        if (window.fbq) try { fbq('track', 'Lead'); } catch (x) {}
+        if (window.gtag) try { gtag('event', 'generate_lead'); } catch (x) {}
+      });
+  });
+})();
+</script>
+</body>
+</html>
