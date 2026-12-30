@@ -1,5 +1,27 @@
 [
   {
+    "slug": "aparelho-auditivo-desconforto",
+    "titulo": "Aparelho auditivo que magoa ou faz comichão",
+    "categoria": "aparelhos",
+    "resumo": "Dor, comichão ou ouvido tapado não têm de fazer parte do uso de aparelhos auditivos. Saiba porque acontecem e o que pode ajudar.",
+    "data": "2026-12-30",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/aparelho-auditivo-desconforto.jpg",
+    "social": {
+      "facebook": "Tira os aparelhos auditivos a meio do dia porque magoam, fazem comichão ou deixam o ouvido tapado?\n\nSentir o aparelho nas primeiras semanas é normal. Dor, feridas ou comichão persistente não são, e muitas vezes têm solução: uma peça de outro tamanho, um ajuste ou uma observação do ouvido.\n\nNo artigo explicamos as causas mais comuns do desconforto, os cuidados do dia-a-dia que ajudam e quando é altura de procurar ajuda.",
+      "instagram": "Aparelhos auditivos que magoam ou fazem comichão acabam na gaveta. Saiba porque acontece e o que pode ajudar a voltar a usá-los com conforto.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#aparelhosauditivos",
+        "#perdaauditiva",
+        "#audicao",
+        "#conforto",
+        "#cuidaraudicao"
+      ]
+    }
+  },
+  {
     "slug": "demencia-perda-auditiva-cuidadores",
     "titulo": "Cuidar de quem tem demência e ouve mal",
     "categoria": "familia",
