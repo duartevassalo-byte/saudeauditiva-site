@@ -1,5 +1,27 @@
 [
   {
+    "slug": "como-ler-audiograma",
+    "titulo": "Como ler um audiograma: guia simples",
+    "categoria": "perda-auditiva",
+    "resumo": "Linhas, cruzes e círculos num gráfico: perceba o que mostra o audiograma e que perguntas fazer depois do exame de audição.",
+    "data": "2026-12-31",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/como-ler-audiograma.jpg",
+    "social": {
+      "facebook": "Fez um exame de audição e trouxe para casa um gráfico cheio de cruzes, círculos e linhas que não sabe bem interpretar?\n\nO audiograma mostra o som mais fraco que cada ouvido consegue detectar, dos graves aos agudos. A regra principal é simples: quanto mais abaixo estão os símbolos, maior é a dificuldade em ouvir.\n\nNo artigo explicamos os eixos, os símbolos, o que significam as diferentes formas da curva e que perguntas fazer na consulta de saúde auditiva.",
+      "instagram": "Cruzes, círculos e linhas: o audiograma parece complicado, mas tem uma regra simples. Quanto mais abaixo estão os símbolos, maior a dificuldade em ouvir.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audiograma",
+        "#audicao",
+        "#perdaauditiva",
+        "#exameauditivo",
+        "#envelhecimentoativo"
+      ]
+    }
+  },
+  {
     "slug": "aparelho-auditivo-desconforto",
     "titulo": "Aparelho auditivo que magoa ou faz comichão",
     "categoria": "aparelhos",
