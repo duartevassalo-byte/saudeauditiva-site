@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teste de audição online gratuito — Saúde Auditiva</title>
+<meta name="description" content="Faça um teste de audição online em 1 minuto: responda a 8 perguntas ou descubra que idade têm os seus ouvidos com um teste de sons. Gratuito.">
+<link rel="canonical" href="https://saudeauditiva.pt/teste-audicao.html">
+<meta property="og:title" content="Que idade têm os seus ouvidos? Faça o teste">
+<meta property="og:description" content="Teste de audição online, gratuito, em 1 minuto.">
+<meta property="og:image" content="https://saudeauditiva.pt/img/landing/teste-og.jpg">
+<meta property="og:url" content="https://saudeauditiva.pt/teste-audicao.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f9f7f3;--paper-dim:#f1ede5;--ink:#1c1917;--mute:#57534e;--rule:#e0d9cc;--accent:#1a5c3a;--accent-dark:#124028;--accent-soft:#e7efea;--warn:#b45309;--warn-soft:#fdf3e6;--serif:'Libre Baskerville',Georgia,serif;--sans:'Libre Franklin',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.top{background:var(--accent-dark);color:#fff;font-size:15px;text-align:center;padding:9px 12px}
+.top a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+header.brand{padding:16px 0;border-bottom:1px solid var(--rule)}
+header.brand .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1040px}
+.logo{font-family:var(--serif);font-size:22px;color:var(--ink);text-decoration:none}
+.logo em{color:var(--accent)}
+.phone{font-weight:700;color:var(--accent);text-decoration:none;font-size:17px;white-space:nowrap}
+main{padding:30px 0 50px}
+.kicker{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:20px;margin-bottom:14px}
+h1{font-family:var(--serif);font-size:34px;line-height:1.2;margin-bottom:12px}
+h2{font-family:var(--serif);font-size:25px;line-height:1.25;margin-bottom:10px}
+.lead{font-size:19px;color:var(--mute);margin-bottom:22px}
+.panel{background:#fff;border:1px solid var(--rule);border-radius:16px;box-shadow:0 10px 30px rgba(28,25,23,.08);padding:24px}
+.screen{display:none}.screen.on{display:block;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mode{display:block;text-align:left;font:inherit;background:#fff;border:2px solid var(--rule);border-radius:16px;padding:22px;cursor:pointer;color:var(--ink);transition:border-color .15s,transform .15s}
+.mode:focus-visible,.mode:active{border-color:var(--accent);transform:translateY(-2px);outline:none}
+.mode .ic{font-size:38px;line-height:1;margin-bottom:10px}
+.mode h3{font-size:20px;margin-bottom:6px}
+.mode p{color:var(--mute);font-size:16px}
+.mode .tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:12px}
+.bar{height:8px;background:var(--paper-dim);border-radius:8px;overflow:hidden;margin-bottom:6px}
+.bar span{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.stepn{font-size:13px;color:var(--mute);margin-bottom:16px;font-weight:600}
+.q{font-size:22px;font-weight:700;margin-bottom:16px;line-height:1.3}
+.opts{display:grid;gap:10px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:19px;font-weight:600;padding:16px 18px;border:2px solid var(--rule);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+.opt:focus-visible{border-color:var(--accent);outline:none}
+@media (hover:hover){.opt:hover{border-color:var(--accent);background:var(--accent-soft)}}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.btn{display:block;width:100%;font:inherit;font-size:19px;font-weight:700;padding:17px;border:0;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer;margin-top:16px;text-align:center;text-decoration:none}
+.btn:hover{background:var(--accent-dark)}
+.btn.alt{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2 .btn{margin-top:0}
+.back{background:none;border:0;font:inherit;font-size:15px;color:var(--mute);cursor:pointer;margin-top:12px;text-decoration:underline}
+.tip{background:var(--warn-soft);border-left:4px solid var(--warn);padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+.small{font-size:14px;color:var(--mute)}
+/* teste de sons */
+.wave{display:flex;align-items:center;justify-content:center;gap:6px;height:90px;margin:16px 0}
+.wave i{display:block;width:8px;height:16px;border-radius:4px;background:var(--rule);transition:background .2s}
+.wave.play i{background:var(--accent);animation:w 1s ease-in-out infinite}
+.wave.play i:nth-child(2){animation-delay:.1s}.wave.play i:nth-child(3){animation-delay:.2s}.wave.play i:nth-child(4){animation-delay:.3s}.wave.play i:nth-child(5){animation-delay:.4s}.wave.play i:nth-child(6){animation-delay:.3s}.wave.play i:nth-child(7){animation-delay:.2s}.wave.play i:nth-child(8){animation-delay:.1s}
+@keyframes w{0%,100%{height:16px}50%{height:80px}}
+.freq{text-align:center;font-weight:700;color:var(--accent);font-size:15px;letter-spacing:.05em}
+/* resultado */
+.result-badge{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.gauge{flex:0 0 96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px;color:#fff;background:var(--accent)}
+.gauge.mid{background:var(--warn)}.gauge.high{background:#9a3412}
+.result-badge h2{margin:0}
+.scale{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:6px 0 4px}
+.scale span{flex:1}
+.scale-lbl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.marker{position:relative;height:16px}
+.marker b{position:absolute;top:0;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:12px solid var(--ink);transform:translateX(-8px)}
+/* formulário */
+label.f{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
+input.t{width:100%;font:inherit;font-size:19px;padding:14px;border:2px solid var(--rule);border-radius:10px;background:#fff}
+input.t:focus{border-color:var(--accent);outline:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);margin:14px 0 4px;line-height:1.45}
+.consent input{width:22px;height:22px;flex:0 0 22px;margin-top:1px;accent-color:var(--accent)}
+.err{color:#b91c1c;font-size:14px;margin-top:8px;display:none}
+.ages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ages .opt{font-size:16px;padding:12px 8px;text-align:center}
+.ok{text-align:center}
+.ok .big{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.share{display:flex;gap:10px;margin-top:14px}
+.share a,.share button{flex:1;margin:0;font-size:16px;padding:13px;white-space:nowrap}
+footer{border-top:1px solid var(--rule);padding:24px 0 40px;font-size:13px;color:var(--mute)}
+footer .wrap{max-width:1040px}
+footer .links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+@media (max-width:640px){h1{font-size:28px}.choose{grid-template-columns:1fr}.panel{padding:18px}.q{font-size:20px}}
+</style>
+</head>
+<body>
+
+<div class="top">Teste gratuito · Prefere falar connosco? <a href="tel:+351210303361">210 303 361</a></div>
+<header class="brand"><div class="wrap">
+  <a class="logo" href="index.html">Saúde <em>Auditiva</em></a>
+  <a class="phone" href="tel:+351210303361">📞 210 303 361</a>
+</div></header>
+
+<main><div class="wrap">
+
+  <!-- ESCOLHA -->
+  <section class="screen on" id="s-inicio">
+    <span class="kicker">Teste gratuito · 1 minuto</span>
+    <h1>Como está a sua audição? Faça o teste</h1>
+    <p class="lead">Escolha um dos testes. No fim, vê o seu resultado logo no ecrã.</p>
+    <div class="choose">
+      <button class="mode" data-go="perguntas">
+        <div class="ic">📝</div>
+        <h3>Teste de 8 perguntas</h3>
+        <p>Responda a perguntas simples sobre o seu dia a dia e veja quantos sinais de perda auditiva tem.</p>
+        <span class="tag">Não precisa de som</span>
+      </button>
+      <button class="mode" data-go="sons">
+        <div class="ic">🎧</div>
+        <h3>Que idade têm os seus ouvidos?</h3>
+        <p>Ouça sons cada vez mais agudos e descubra até onde os seus ouvidos chegam.</p>
+        <span class="tag">Use auscultadores</span>
+      </button>
+    </div>
+    <p class="small" style="margin-top:16px">Estes testes são informativos e não substituem uma avaliação feita por um especialista.</p>
+  </section>
+
+  <!-- TESTE DE PERGUNTAS -->
+  <section class="screen" id="s-perguntas">
+    <div class="panel">
+      <div class="bar"><span id="q-bar"></span></div>
+      <div class="stepn" id="q-n">Pergunta 1 de 8</div>
+      <p class="q" id="q-txt"></p>
+      <div class="opts" id="q-opts">
+        <button class="opt" data-p="2">Sim, muitas vezes</button>
+        <button class="opt" data-p="1">Às vezes</button>
+        <button class="opt" data-p="0">Não</button>
+      </div>
+      <button class="back" id="q-back">← Voltar</button>
+    </div>
+  </section>
+
+  <!-- TESTE DE SONS -->
+  <section class="screen" id="s-sons">
+    <div class="panel">
+      <div id="t-prep">
+        <h2>Antes de começar</h2>
+        <div class="tip">🎧 Ponha <b>auscultadores</b> e vá para um sítio <b>silencioso</b>. As colunas do telemóvel não reproduzem bem os sons mais agudos.</div>
+        <p>Primeiro vai ouvir um som de referência. Ajuste o volume do aparelho até o ouvir de forma clara e confortável, sem incomodar.</p>
+        <div class="wave" id="t-wave0"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="row2">
+          <button class="btn alt" id="t-ref">▶ Ouvir som de referência</button>
+          <button class="btn" id="t-start">Já ajustei, começar</button>
+        </div>
+        <button class="back" data-home>← Voltar</button>
+      </div>
+      <div id="t-run" style="display:none">
+        <div class="bar"><span id="t-bar"></span></div>
+        <div class="stepn" id="t-n">Som 1 de 7</div>
+        <p class="q" style="text-align:center">Ouve este som?</p>
+        <div class="wave" id="t-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="freq" id="t-freq"></p>
+        <button class="btn alt" id="t-again" style="margin-bottom:12px">↻ Repetir o som</button>
+        <div class="row2">
+          <button class="btn" id="t-yes">Sim, ouço</button>
+          <button class="btn alt" id="t-no">Não ouço</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section class="screen" id="s-resultado">
+    <div class="panel">
+      <div class="result-badge">
+        <div class="gauge" id="r-gauge"></div>
+        <div><p class="small" id="r-kicker">O seu resultado</p><h2 id="r-title"></h2></div>
+      </div>
+      <div id="r-scale" style="display:none">
+        <div class="marker"><b id="r-mark"></b></div>
+        <div class="scale"><span style="background:#2f855a"></span><span style="background:#d69e2e"></span><span style="background:#c05621"></span></div>
+        <div class="scale-lbl"><span>Poucos sinais</span><span>Alguns sinais</span><span>Vários sinais</span></div>
+      </div>
+      <p id="r-text" style="margin-top:14px"></p>
+      <div class="tip" id="r-tip"></div>
+      <a href="#s-form" class="btn" id="r-cta">Marcar avaliação auditiva gratuita →</a>
+      <div class="share">
+        <a class="btn alt" id="r-wa" target="_blank" rel="noopener">📲 Partilhar</a>
+        <button class="btn alt" data-home style="margin:0;font-size:16px;padding:13px">🔁 Outro teste</button>
+      </div>
+      <p class="small" style="margin-top:14px">Este teste é apenas informativo e não é um diagnóstico. Só uma avaliação feita por um especialista diz como está a sua audição.</p>
+    </div>
+
+    <div class="panel" id="s-form" style="margin-top:20px">
+      <form id="lead" novalidate>
+        <h2>Peça a sua avaliação auditiva gratuita</h2>
+        <p class="small" style="margin-bottom:6px">Feita por um especialista, num consultório perto de si. Sem custo e sem compromisso.</p>
+        <label class="f">Que idade tem?</label>
+        <div class="ages" id="ages">
+          <button type="button" class="opt" data-v="Menos de 60">Menos de 60</button>
+          <button type="button" class="opt" data-v="60 a 69">60 a 69</button>
+          <button type="button" class="opt" data-v="70 ou mais">70 ou mais</button>
+        </div>
+        <label class="f" for="f-cp">Código postal</label>
+        <input class="t" id="f-cp" inputmode="numeric" autocomplete="postal-code" placeholder="Ex.: 1000-001" maxlength="8">
+        <label class="f" for="f-nome">Nome</label>
+        <input class="t" id="f-nome" autocomplete="name">
+        <label class="f" for="f-tel">Telemóvel ou telefone</label>
+        <input class="t" id="f-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="9xx xxx xxx">
+        <label class="consent consent-row">
+          <input type="checkbox" id="f-consent">
+          <span>Autorizo a Saúde Auditiva a usar os meus dados para marcar a minha avaliação auditiva e a partilhá-los com o consultório que a vai fazer (<a href="privacidade.html" target="_blank">Política de Privacidade</a>).</span>
+        </label>
+        <p class="err" id="f-err">Escolha a idade e preencha o código postal, o nome, um telefone válido e a autorização.</p>
+        <button type="submit" class="btn" id="f-send">Pedir avaliação gratuita →</button>
+        <p class="small" style="text-align:center;margin-top:10px">🔒 Ligamos-lhe para combinar o dia e a hora.</p>
+      </form>
+      <div class="ok" id="f-ok" style="display:none">
+        <div class="big">✓</div>
+        <h2>Pedido recebido!</h2>
+        <p>Obrigado. Vamos ligar-lhe nas próximas horas úteis para combinar a sua avaliação.</p>
+        <p style="margin-top:10px">Se preferir, ligue já para o <a href="tel:+351210303361"><b>210 303 361</b></a> (seg. a sex., 9h–18h).</p>
+      </div>
+    </div>
+  </section>
+
+</div></main>
+
+<footer><div class="wrap">
+  <div class="links">
+    <a href="index.html">saudeauditiva.pt</a>
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Uso</a>
+    <a href="legal.html">Informação legal</a>
+  </div>
+  <p>Saúde Auditiva · Portal informativo sobre audição em Portugal. Os testes desta página são informativos e não substituem aconselhamento médico ou audiológico.</p>
+</div></footer>
+
+<script>
+(function(){
+  var LEADS = 'https://script.google.com/macros/s/AKfycbzIkkYVOvffUVxlN9Yu-tFR9R9QCv9BXaztjU3cUfLETfP6nhI5C3LjRK9Z21_aWslA/exec';
+  var FORMSPREE = 'https://formspree.io/f/mzdyknzg';
+  var $ = function(id){ return document.getElementById(id); };
+  var utm = new URLSearchParams(location.search);
+  var resultadoTxt = '';
+
+  function show(id){
+    document.querySelectorAll('.screen').forEach(function(s){ s.classList.toggle('on', s.id === id); });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('[data-go]').forEach(function(b){
+    b.addEventListener('click', function(){ b.dataset.go === 'sons' ? iniciarSons() : iniciarPerguntas(); });
+  });
+  document.querySelectorAll('[data-home]').forEach(function(b){
+    b.addEventListener('click', function(){ pararSom(); show('s-inicio'); });
+  });
+
+  /* ---------- Teste de perguntas ---------- */
+  var PERG = [
+    'Pede muitas vezes às pessoas para repetirem o que disseram?',
+    'Põe a televisão ou o rádio mais alto do que a sua família gosta?',
+    'Tem dificuldade em perceber conversas quando há barulho à volta, como num café ou num almoço de família?',
+    'Ouve mal ao telefone?',
+    'Parece-lhe que as pessoas falam baixo ou pouco claro?',
+    'Já alguém lhe disse que ouve mal ou que fala alto?',
+    'Sente zumbidos ou apitos nos ouvidos?',
+    'Evita conversas ou encontros por ter dificuldade em ouvir?'
+  ];
+  var resp = [], qi = 0;
+  function iniciarPerguntas(){ resp = []; qi = 0; pintarPergunta(); show('s-perguntas'); }
+  function pintarPergunta(){
+    $('q-txt').textContent = PERG[qi];
+    $('q-n').textContent = 'Pergunta ' + (qi + 1) + ' de ' + PERG.length;
+    $('q-bar').style.width = (qi / PERG.length * 100) + '%';
+    document.querySelectorAll('#q-opts .opt').forEach(function(o){ o.classList.toggle('sel', resp[qi] !== undefined && +o.dataset.p === resp[qi]); });
+  }
+  $('q-opts').addEventListener('click', function(e){
+    var b = e.target.closest('.opt'); if (!b) return;
+    resp[qi] = +b.dataset.p; b.classList.add('sel');
+    setTimeout(function(){
+      if (qi < PERG.length - 1){ qi++; pintarPergunta(); }
+      else { $('q-bar').style.width = '100%'; resultadoPerguntas(); }
+    }, 200);
+  });
+  $('q-back').addEventListener('click', function(){ if (qi > 0){ qi--; pintarPergunta(); } else show('s-inicio'); });
+
+  function resultadoPerguntas(){
+    var pts = resp.reduce(function(a, b){ return a + b; }, 0), max = PERG.length * 2;
+    var nivel, titulo, texto, dica;
+    if (pts <= 3){
+      nivel = ''; titulo = 'Poucos sinais de perda auditiva';
+      texto = 'Pelas suas respostas, a sua audição não lhe está a causar grandes dificuldades no dia a dia. Ótimo!';
+      dica = 'A perda auditiva começa devagar e muitas vezes não se nota. A partir dos 60 anos, vale a pena fazer uma avaliação com regularidade, mesmo sem queixas.';
+    } else if (pts <= 8){
+      nivel = 'mid'; titulo = 'Tem alguns sinais de perda auditiva';
+      texto = 'Algumas das situações que descreveu são sinais comuns de que a audição pode estar a mudar.';
+      dica = 'Uma avaliação feita por um especialista diz-lhe exatamente como está a sua audição. É rápida e, connosco, é gratuita.';
+    } else {
+      nivel = 'high'; titulo = 'Tem vários sinais de perda auditiva';
+      texto = 'Muitas das situações que descreveu são sinais frequentes de perda auditiva, que pode estar a afetar o seu dia a dia.';
+      dica = 'Recomendamos que faça uma avaliação auditiva com um especialista. Detetar cedo faz diferença, e a avaliação é gratuita.';
+    }
+    $('r-gauge').className = 'gauge ' + nivel;
+    $('r-gauge').textContent = pts + '/' + max;
+    $('r-kicker').textContent = 'Resultado do teste de 8 perguntas';
+    $('r-title').textContent = titulo;
+    $('r-text').textContent = texto;
+    $('r-tip').textContent = dica;
+    $('r-scale').style.display = 'block';
+    $('r-mark').style.left = Math.min(98, Math.max(2, pts / max * 100)) + '%';
+    resultadoTxt = 'Teste de perguntas: ' + pts + '/' + max + ' (' + titulo.toLowerCase() + ')';
+    partilha('Fiz o teste de audição em 1 minuto. Experimente também:');
+    show('s-resultado');
+  }
+
+  /* ---------- Teste de sons ---------- */
+  var FREQS = [
+    { hz: 8000,  idade: 'mais de 60 anos', anos: 60 },
+    { hz: 10000, idade: 'cerca de 60 anos', anos: 60 },
+    { hz: 12000, idade: 'cerca de 50 anos', anos: 50 },
+    { hz: 14000, idade: 'cerca de 40 anos', anos: 40 },
+    { hz: 15000, idade: 'cerca de 30 anos', anos: 30 },
+    { hz: 16000, idade: 'menos de 30 anos', anos: 25 },
+    { hz: 17000, idade: 'menos de 25 anos', anos: 20 }
+  ];
+  var ctx = null, osc = null, gain = null, fi = 0, ultimaOuvida = -1;
+
+  function audio(){
+    if (!ctx){ var AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function tocar(hz, dur, wave){
+    pararSom();
+    var c = audio(), t = c.currentTime;
+    osc = c.createOscillator(); gain = c.createGain();
+    osc.type = 'sine'; osc.frequency.value = hz;
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(0.25, t + 0.08);
+    gain.gain.setValueAtTime(0.25, t + dur - 0.15);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(gain).connect(c.destination);
+    osc.start(t); osc.stop(t + dur + 0.02);
+    var w = $(wave); w.classList.add('play');
+    osc.onended = function(){ w.classList.remove('play'); };
+  }
+  function pararSom(){
+    try { if (osc) osc.stop(); } catch (x) {}
+    document.querySelectorAll('.wave').forEach(function(w){ w.classList.remove('play'); });
+  }
+
+  function iniciarSons(){ $('t-prep').style.display = 'block'; $('t-run').style.display = 'none'; show('s-sons'); }
+  $('t-ref').addEventListener('click', function(){ tocar(1000, 2.5, 't-wave0'); });
+  $('t-start').addEventListener('click', function(){
+    fi = 0; ultimaOuvida = -1;
+    $('t-prep').style.display = 'none'; $('t-run').style.display = 'block';
+    passoSom();
+  });
+  function passoSom(){
+    var f = FREQS[fi];
+    $('t-n').textContent = 'Som ' + (fi + 1) + ' de ' + FREQS.length;
+    $('t-bar').style.width = (fi / FREQS.length * 100) + '%';
+    $('t-freq').textContent = (f.hz / 1000).toString().replace('.', ',') + ' kHz';
+    setTimeout(function(){ tocar(f.hz, 2.2, 't-wave'); }, 250);
+  }
+  $('t-again').addEventListener('click', function(){ tocar(FREQS[fi].hz, 2.2, 't-wave'); });
+  $('t-yes').addEventListener('click', function(){
+    ultimaOuvida = fi;
+    if (fi < FREQS.length - 1){ fi++; passoSom(); } else { pararSom(); resultadoSons(); }
+  });
+  $('t-no').addEventListener('click', function(){ pararSom(); resultadoSons(); });
+
+  function resultadoSons(){
+    $('r-scale').style.display = 'none';
+    $('r-kicker').textContent = 'Os seus ouvidos têm';
+    var titulo, texto, dica, nivel;
+    if (ultimaOuvida < 0){
+      nivel = 'high'; $('r-gauge').textContent = '?';
+      titulo = 'Não ouviu o primeiro som';
+      texto = 'Não ouviu o som de 8 kHz. Pode ser do volume ou dos auscultadores, mas também pode indicar uma perda auditiva nos sons agudos.';
+      dica = 'Confirme o volume e repita o teste. Se continuar sem ouvir, faça uma avaliação com um especialista. É gratuita.';
+      resultadoTxt = 'Teste de sons: não ouviu 8 kHz';
+    } else {
+      var f = FREQS[ultimaOuvida];
+      nivel = f.anos >= 60 ? 'mid' : '';
+      $('r-gauge').textContent = f.anos >= 60 ? '60+' : f.anos;
+      titulo = 'Ouvidos de ' + f.idade;
+      texto = 'O som mais agudo que ouviu foi de ' + (f.hz / 1000) + ' kHz. Com a idade, deixamos de ouvir primeiro os sons mais agudos, e é por isso que este teste dá uma ideia da "idade" dos seus ouvidos.';
+      dica = f.anos >= 50
+        ? 'Os sons agudos são os primeiros a perder-se e são eles que dão clareza às palavras. Uma avaliação com um especialista mostra como está a sua audição em todos os sons. É gratuita.'
+        : 'Bom resultado! Mesmo assim, a partir dos 60 anos vale a pena fazer uma avaliação completa com regularidade.';
+      resultadoTxt = 'Teste de sons: ouviu até ' + (f.hz / 1000) + ' kHz (ouvidos de ' + f.idade + ')';
+    }
+    $('r-gauge').className = 'gauge ' + nivel;
+    $('r-title').textContent = titulo;
+    $('r-text').textContent = texto;
+    $('r-tip').textContent = dica;
+    partilha('Descobri que idade têm os meus ouvidos. Experimente também:');
+    show('s-resultado');
+  }
+
+  function partilha(txt){
+    $('r-wa').href = 'https://wa.me/?text=' + encodeURIComponent(txt + ' https://saudeauditiva.pt/teste-audicao.html');
+  }
+
+  /* ---------- Formulário ---------- */
+  var idade = '';
+  $('ages').addEventListener('click', function(e){
+    var b = e.target.closest('.opt'); if (!b) return;
+    document.querySelectorAll('#ages .opt').forEach(function(x){ x.classList.remove('sel'); });
+    b.classList.add('sel'); idade = b.dataset.v;
+  });
+  var cp = $('f-cp');
+  cp.addEventListener('input', function(){
+    var d = cp.value.replace(/\D/g, '').slice(0, 7);
+    cp.value = d.length > 4 ? d.slice(0, 4) + '-' + d.slice(4) : d;
+  });
+  $('r-cta').addEventListener('click', function(e){
+    e.preventDefault(); $('s-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  $('lead').addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = $('f-nome').value.trim();
+    var tel = $('f-tel').value.replace(/[^\d+]/g, '');
+    var ok = idade && cp.value.replace(/\D/g, '').length >= 4 && nome.length >= 2 &&
+             tel.replace(/\D/g, '').length >= 9 && $('f-consent').checked;
+    $('f-err').style.display = ok ? 'none' : 'block';
+    if (!ok) return;
+    var btn = $('f-send'); btn.disabled = true; btn.textContent = 'A enviar…';
+    var campanha = [utm.get('utm_source'), utm.get('utm_campaign'), utm.get('utm_content')].filter(Boolean).join(' / ');
+    var fd = new FormData();
+    fd.append('nome', nome);
+    fd.append('telefone', tel);
+    fd.append('mensagem', resultadoTxt + ' · Idade: ' + idade + ' · Código postal: ' + cp.value + (campanha ? ' · Campanha: ' + campanha : ''));
+    fd.append('idade', idade);
+    fd.append('codigo_postal', cp.value);
+    fd.append('resultado_teste', resultadoTxt);
+    fd.append('consentimento', 'sim');
+    fd.append('consent_versao', '2026-12-29');
+    fd.append('consent_data', new Date().toISOString());
+    fd.append('consent_texto', '[x] ' + document.querySelector('.consent-row span').innerText.trim());
+    fd.append('origem', 'saudeauditiva.pt — teste-audicao');
+    fd.append('pagina', location.pathname + location.search);
+    fd.append('_subject', 'Nova lead (teste de audição) — saudeauditiva.pt');
+    try {
+      var p = new URLSearchParams(); fd.forEach(function(v, k){ p.append(k, v); });
+      fetch(LEADS, { method: 'POST', mode: 'no-cors', body: p, keepalive: true }).catch(function(){});
+    } catch (x) {}
+    fetch(FORMSPREE, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
+      .catch(function(){})
+      .then(function(){
+        $('lead').style.display = 'none'; $('f-ok').style.display = 'block';
+        if (window.fbq) try { fbq('track', 'Lead'); } catch (x) {}
+      });
+  });
+
+  // Entrada direta: teste-audicao.html?teste=sons ou ?teste=perguntas
+  var t = utm.get('teste');
+  if (t === 'sons') iniciarSons(); else if (t === 'perguntas') iniciarPerguntas();
+})();
+</script>
+</body>
+</html>
