@@ -1,5 +1,27 @@
 [
   {
+    "slug": "zumbido-pulsatil",
+    "titulo": "Ouvir o coração no ouvido: o zumbido pulsátil",
+    "categoria": "sinais-alerta",
+    "resumo": "Um som que bate ao ritmo do coração dentro do ouvido chama-se zumbido pulsátil. A causa é muitas vezes simples, mas deve ser sempre avaliada.",
+    "data": "2027-01-01",
+    "tempo_leitura": "5 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/zumbido-pulsatil.jpg",
+    "social": {
+      "facebook": "Já se deitou à noite e ouviu um «tum-tum» no ouvido, ao ritmo do coração? Este som tem nome: zumbido pulsátil.\n\nÉ menos comum do que o apito contínuo que muitas pessoas conhecem e, na maioria das vezes, tem uma causa benigna. Mas, por poder estar ligado à circulação do sangue, é um sintoma que deve ser sempre avaliado.\n\nNo artigo explicamos como o reconhecer, quais as causas possíveis, quando procurar ajuda com urgência e o que esperar da consulta de saúde auditiva.",
+      "instagram": "Um som no ouvido que bate ao ritmo do coração chama-se zumbido pulsátil. Quase sempre tem explicação simples, mas deve ser avaliado.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#zumbido",
+        "#acufeno",
+        "#zumbidopulsatil",
+        "#audicao",
+        "#sinaisdealerta"
+      ]
+    }
+  },
+  {
     "slug": "como-ler-audiograma",
     "titulo": "Como ler um audiograma: guia simples",
     "categoria": "perda-auditiva",
