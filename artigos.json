@@ -1,5 +1,27 @@
 [
   {
+    "slug": "vacinas-e-audicao",
+    "titulo": "Vacinas e audição: uma protecção pouco conhecida",
+    "categoria": "prevencao",
+    "resumo": "Meningite, papeira, sarampo ou rubéola podem deixar perda auditiva permanente. Saiba como a vacinação ajuda a proteger a audição, também depois dos 50.",
+    "data": "2027-01-02",
+    "tempo_leitura": "6 min",
+    "autor": "Redacção Saúde Auditiva",
+    "imagem": "https://saudeauditiva.pt/img/artigos/vacinas-e-audicao.jpg",
+    "social": {
+      "facebook": "Quando pensa em proteger os ouvidos, lembra-se do ruído. Mas já pensou nas vacinas?\n\nAlgumas infecções, como a meningite, a papeira, o sarampo ou a rubéola, podem deixar uma perda auditiva permanente. A Organização Mundial da Saúde inclui a vacinação entre as medidas que ajudam a prevenir a perda auditiva.\n\nNo artigo explicamos que infecções estão em causa, porque também interessam depois dos 50 anos e que perguntas levar ao médico de família.",
+      "instagram": "Meningite, papeira, sarampo ou rubéola podem deixar perda auditiva permanente. Saiba como a vacinação ajuda a proteger os ouvidos, em qualquer idade.",
+      "hashtags": [
+        "#saudeauditiva",
+        "#audicao",
+        "#vacinacao",
+        "#prevencao",
+        "#perdaauditiva",
+        "#saude50mais"
+      ]
+    }
+  },
+  {
     "slug": "zumbido-pulsatil",
     "titulo": "Ouvir o coração no ouvido: o zumbido pulsátil",
     "categoria": "sinais-alerta",
